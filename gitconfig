@@ -1,0 +1,28 @@
+[include]
+    path = ~/.gitconfig.local
+
+[includeIf "gitdir:~/personal/"]
+    path = ~/.gitconfig-personal
+
+[includeIf "gitdir:~/workplace/"]
+    path = ~/.gitconfig-work
+
+[init]
+    defaultBranch = main
+
+[core]
+    autocrlf = input
+    excludesFile = ~/.config/git/ignore
+
+[pull]
+    rebase = true
+
+[push]
+    default = current
+    autoSetupRemote = true
+
+[fetch]
+    prune = true
+
+[rebase]
+    autostash = true

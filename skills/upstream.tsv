@@ -1,5 +1,4 @@
 # skill	GitHub source pinned to a verified revision	optional skill selection
-archify-review	https://github.com/tt-a1i/archify/tree/bc8cdc854c8046e281222a7018ab10fbe623d0d3/.agents/skills/archify-review
-excalidraw-diagram-generator	https://github.com/github/awesome-copilot/tree/e2769d62ed61664e03cabfb4d911552cc0c8e874/skills/excalidraw-diagram-generator
-remove-deadcode	https://github.com/code-yeongyu/oh-my-openagent/tree/2a3e8609a60ab1a35992f4b6078adaab9f6e56d2/.agents/skills/remove-deadcode
-poteto-mode	https://github.com/cursor/plugins/tree/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack	*
+poteto-mode	https://github.com/mariusflorescu/pstack-t3/tree/cdb933132dad52ff1fc94e3d58648aa1435ce8cd	*
+spec-driven-development	https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488	*
+t3-workflows	https://github.com/pingdotgg/t3code/tree/b1f4a74ce7bb8d1ca746f906dd2e850bd9dd6227/skills/t3-workflows

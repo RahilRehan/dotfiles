@@ -1,0 +1,6 @@
+command = /bin/zsh --login
+macos-option-as-alt = true
+
+keybind = super+left=text:\x01
+keybind = super+right=text:\x05
+keybind = super+backspace=text:\x15
